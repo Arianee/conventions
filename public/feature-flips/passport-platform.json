@@ -5,6 +5,9 @@
       "jmm-sync-2": {
         "forge": { "enabled": true, "apiUrl": "https://passport-platform.api.staging.arianee.com" }
       },
+       "bdh-jmm": {
+        "forge": { "enabled": false, "apiUrl": "https://passport-platform.api.arianee.com" }
+      },
       "darty": {
         "forge": { "enabled": true, "apiUrl": "https://passport-platform.api.staging.arianee.com" }
       }
