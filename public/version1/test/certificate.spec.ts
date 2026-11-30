@@ -4,7 +4,7 @@ const ArianeeAsset = require('../ArianeeAsset.json');
 const ArianeeProductCertificate = require('../ArianeeProductCertificate-i18n.json');
 
 describe("Hash of certificate should not change", () => {
-    it('ArianeeAsset', async (done) => {
+    it('ArianeeAsset', async () => {
         const expectedHash = "0xd98c122902dc4c0b41424ff7d4c5a4bb2d8326af09021d58efe12f975cb5be53";
 
         const content = {
@@ -29,10 +29,9 @@ describe("Hash of certificate should not change", () => {
         const hash = await wallet.utils.cert(ArianeeAsset, content);
         expect(hash).toBe(expectedHash);
 
-        done();
     });
 
-    it('1/ ArianeeProductCertificate-i18n', async (done) => {
+    it('1/ ArianeeProductCertificate-i18n', async () => {
         const expectedHash = "0x30cf30b589a602d5d9667a344f69471e20e11c4689cd089377bf70da3c85804d";
 
         const content = {
@@ -59,10 +58,9 @@ describe("Hash of certificate should not change", () => {
         const wallet = arianee.fromRandomMnemonic();
         const hash = await wallet.utils.cert(ArianeeProductCertificate, content);
         expect(hash).toBe(expectedHash);
-        done();
     })
 
-    it('2/ ArianeeProductCertificate-i18n', async (done) => {
+    it('2/ ArianeeProductCertificate-i18n', async () => {
         const expectedHash = "0xf0698d7f981c31cbe27c838dc6ab76cf1b9898f9e6281bb6265cda50bb74c75b";
 
         const content = {
@@ -182,7 +180,6 @@ describe("Hash of certificate should not change", () => {
         const wallet = arianee.fromRandomMnemonic();
         const hash = await wallet.utils.cert(ArianeeProductCertificate, content);
         expect(hash).toBe(expectedHash);
-        done();
     })
 
 });

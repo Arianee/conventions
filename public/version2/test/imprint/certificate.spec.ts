@@ -6,7 +6,7 @@ const ArianeeProductCertificate = require('../../ArianeeProductCertificate-i18n.
 const PreviousVersionArianeeProductCertificate = require('../../../version1/ArianeeProductCertificate-i18n.json');
 
 describe("Hash of certificate should not change", () => {
-    it('1/ DEV ArianeeProductCertificate-i18n', async (done) => {
+    it('1/ DEV ArianeeProductCertificate-i18n', async () => {
         const expectedHash = "0x1b13ce3a9607dc0530de54d9e0fe3d0cec9afb996f6c5be8f5461ae97aaeb1c2";
 
         const content = {
@@ -33,10 +33,9 @@ describe("Hash of certificate should not change", () => {
         const wallet = arianee.fromRandomMnemonic();
         const hash = await wallet.utils.cert(ArianeeProductCertificate, content);
         expect(hash).toBe(expectedHash);
-        done();
     })
 
-    it('2/ ArianeeProductCertificate-i18n', async (done) => {
+    it('2/ ArianeeProductCertificate-i18n', async () => {
         const expectedHash = "0xe61107117921cf235970bbdfe24b1b89f2a09db80e9f24a76d86be9645dd5b99";
 
         const content = {
@@ -158,10 +157,9 @@ describe("Hash of certificate should not change", () => {
         const wallet = arianee.fromRandomMnemonic();
         const hash = await wallet.utils.cert(ArianeeProductCertificate, content);
         expect(hash).toBe(expectedHash);
-        done();
     })
 
-    it('3/ ArianeeProduct Certificate-i18n', async (done) => {
+    it('3/ ArianeeProduct Certificate-i18n', async () => {
         const content = {
             "$schema": "https://cert.arianee.org/version2/ArianeeProductCertificate-i18n.json",
             "language": "en-US",
@@ -342,7 +340,6 @@ describe("Hash of certificate should not change", () => {
         const wallet = arianee.fromRandomMnemonic();
         const hash = await wallet.utils.cert(ArianeeProductCertificate, content);
         expect(hash).toBe(expectedHash);
-        done();
     })
 
 });

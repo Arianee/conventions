@@ -20,12 +20,12 @@
   "homepage": "https://github.com/Arianee/conventions#readme",
   "devDependencies": {
     "@arianee/arianeejs": "^1.102.0",
-    "@types/jest": "^25.1.2",
-    "@types/node": "^13.7.1",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.19.43",
     "isobjectmatchingmodel": "^1.0.1",
     "jest": "^30.5.2",
-    "ts-jest": "^25.2.0",
-    "typescript": "^3.5.3"
+    "ts-jest": "^29.4.15",
+    "typescript": "^5.9.3"
   },
   "overrides": {
     "request": {

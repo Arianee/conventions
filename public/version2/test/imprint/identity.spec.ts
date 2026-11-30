@@ -6,7 +6,7 @@ const PreviousVersionArianeeIdentity = require('../../../version1/ArianeeBrandId
 
 
 describe("Hash of identity should not change", () => {
-  it('ArianeeIdentity', async (done) => {
+  it('ArianeeIdentity', async () => {
     const expectedHash = "0x7f979d5c1699db2333fd24318904bbc407f568ef9dd3154526b936ca48f938ee";
 
 
@@ -49,7 +49,6 @@ describe("Hash of identity should not change", () => {
     const hash = await wallet.utils.cert(ArianeeIdentity, content);
     expect(hash).toBe(expectedHash);
 
-    done();
   });
 
 

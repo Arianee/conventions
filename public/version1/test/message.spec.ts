@@ -4,7 +4,7 @@ const ArianeeMessage = require('../ArianeeMessage-i18n.json');
 
 describe("Hash of message should not change", () => {
 
-    it('ArianeeMessage-i18n', async (done) => {
+    it('ArianeeMessage-i18n', async () => {
         const expectedHash = "0xa39558edebc4fae7cc525ddc16f8811f6255f18bb4a67985ceb35362af6a5022";
 
         const content = {
@@ -92,7 +92,6 @@ describe("Hash of message should not change", () => {
         const wallet = arianee.fromRandomMnemonic();
         const hash = await wallet.utils.cert(ArianeeMessage, content);
         expect(hash).toBe(expectedHash);
-        done();
     })
 
 });
