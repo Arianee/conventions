@@ -41,7 +41,7 @@ jobs:
           override-ci-command: npm ci --ignore-scripts
       - run:
           name: test
-          command: npm run test
+          command: npm run test -- --maxWorkers=2
   deploy:
     docker:
       - image: cimg/node:20.11.0
