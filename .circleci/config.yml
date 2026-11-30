@@ -35,7 +35,10 @@ jobs:
       - image: cimg/node:20.11.0
     steps:
       - checkout
-      - node/install-packages
+      - node/install-packages:
+          # sha3 (transitive, via arianeejs > eth-lib > keccakjs) can't compile its native addon on Node 20;
+          # keccakjs falls back to pure JS, so skip install scripts.
+          override-ci-command: npm ci --ignore-scripts
       - run:
           name: test
           command: npm run test
