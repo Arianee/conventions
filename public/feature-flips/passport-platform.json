@@ -1,23 +1,37 @@
 {
-  "version": 1,
-  "staging": {
-    "brands": {
-      "jmm-sync-2": {
-        "forge": { "enabled": true, "apiUrl": "https://passport-platform.api.staging.arianee.com" }
+   "version":1,
+   "staging":{
+      "brands":{
+         "jmm-sync-2":{
+            "forge":{
+               "enabled":true,
+               "apiUrl":"https://passport-platform.api.staging.arianee.com"
+            }
+         },
+         "darty":{
+            "forge":{
+               "enabled":true,
+               "apiUrl":"https://passport-platform.api.staging.arianee.com"
+            }
+         }
       },
- 
-      "darty": {
-        "forge": { "enabled": true, "apiUrl": "https://passport-platform.api.staging.arianee.com" }
+      "dapp":{
+         "enabled":false,
+         "redirectUrl":"https://passport-viewer.staging.arianee.com"
       }
-    },
-    "dapp": { "enabled": false, "redirectUrl": "https://passport-viewer.staging.arianee.com" }
-  },
-  "prod": {
-    "brands": {
-      "bdh-jmm": {
-        "forge": { "enabled": false, "apiUrl": "https://passport-platform.api.arianee.com" }
+   },
+   "prod":{
+      "brands":{
+         "bdh-jmm":{
+            "forge":{
+               "enabled":false,
+               "apiUrl":"https://passport-platform.api.arianee.com"
+            }
+         }
       },
-    },
-    "dapp": { "enabled": false, "redirectUrl": "https://passport-viewer.arianee.com" }
-  }
+      "dapp":{
+         "enabled":false,
+         "redirectUrl":"https://passport-viewer.arianee.com"
+      }
+   }
 }
