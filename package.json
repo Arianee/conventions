@@ -30,6 +30,19 @@
   "overrides": {
     "request": {
       "form-data": "^2.5.6"
-    }
+    },
+    "@arianee/arianeejs": {
+      "axios": "~0.33.0"
+    },
+    "@ethersproject/providers": {
+      "ws": "^8.21.0"
+    },
+    "eth-lib": {
+      "ws": "^5.2.5"
+    },
+    "swarm-js": {
+      "tar": "^7.5.24"
+    },
+    "lodash": "^4.18.0"
   }
 }
