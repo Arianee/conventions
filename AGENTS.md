@@ -16,7 +16,11 @@ Contains Arianee Protocol conventions — JSON schema definitions for contract a
 
 ```
 public/
-└── version1/     # JSON schema definitions
+├── version1/ to version9/   # JSON schema definitions, one folder per version
+├── contractAddresses/       # Contract addresses per protocol
+├── eventTemplates/
+├── feature-flips/
+└── assets/, cert/, contexts/, gasStation/, transparency/, validators/
 ```
 
 ## Development
